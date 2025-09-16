@@ -1,0 +1,134 @@
+@import "tailwindcss";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  position: fixed;
+  top: 0px;
+  right: 0px;
+  width: 100%;
+  background: linear-gradient(135deg, #8bafd2, #9013fe);
+  padding: 15px;
+  box-shadow: 0 2px 9px rgb(0, 0, 0);
+}
+
+.cantaner {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color:rgb(67, 65, 65);
+  letter-spacing: 1px;
+}
+
+span {
+  margin-left: 10px;
+  padding: 2px 5px;
+  background-color: transparent;
+  color: #fff;
+}
+
+.links ul {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+li {
+  text-decoration: none;
+}
+.nav-links {
+  color: #fff;
+  text-decoration: none;
+  font-size: 20px;
+
+  padding: 5px 12px;
+  border-radius: 30px;
+  background-color: #4a90e2;
+  font-weight: 550;
+}
+.nav-link {
+  text-decoration: none;
+  color: #fff;
+}
+
+.nav-link:hover {
+  color: rgb(196, 220, 18);
+  border-bottom: 2px solid black;
+  transition: all 1s ease;
+}
+
+.nav-link.active {
+  color:pink;
+  border-bottom: 2px solid #ffcc00;
+  padding-bottom: 3px;
+}
+/* footer */
+
+footer {
+  background: #222;
+  color: #fff;
+  padding: 40px 20px 20px;
+  margin-top: 40px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: auto;
+  gap: 30px;
+}
+
+.footer-container h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #ffcc00;
+}
+
+.footer-about p,
+.footer-contact p {
+  line-height: 1.6;
+  font-size: 0.95rem;
+  color: #ddd;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links ul li {
+  margin-bottom: 10px;
+}
+
+.footer-links ul li a {
+  color: #ddd;
+  /* text-decoration: none; */
+  transition: color 0.3s;
+}
+
+.footer-links ul li a:hover {
+  color: #ffcc00;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  border-top: 1px solid #444;
+  padding-top: 15px;
+  font-size: 0.9rem;
+  color: #bbb;
+}
