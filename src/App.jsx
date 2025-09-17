@@ -1,44 +1,45 @@
 import './App.css'
-import { createBrowserRouter,  RouterProvider } from "react-router-dom"
-import { Home } from './pages/Home';
-import { Services } from './pages/Services';
-import { AppLayout } from './Component/AppLayout';
-import { Contact } from './pages/Contact';
-import { About } from './pages/About';
-import { Cart } from './pages/Cart';
+import { createBrowserRouter,RouterProvider } from 'react-router-dom';
+import { AppLayoput } from './Applayout/AppLayout'
+import { Home } from './Navlink/Home';
+import { About } from './Navlink/About';
+import { Contact } from './Navlink/Contact';
+import { Services } from './Navlink/Services';
+import { useState } from 'react';
+import { Cart } from './Navlink/Cart';
 
-
- const App = () => {
-    
+function App() {
+  const[cart,setCart] = useState([]);
   const router = createBrowserRouter([
-
     {
       path:"/",
-      element: <AppLayout />,
-      children:[
-            {
-      path:"/home",
-      element: <Home />,
-    },
-      {
-      path:"/services",
-      element: <Services />,
-    },
-  {
-      path:"/contact",
-      element: <Contact/>,
-    },
-    {
-      path:"/about",
-      element: <About />
-    },
-    {
-      path:"/cart",
-      element:<Cart />
+      element: <AppLayoput cart={cart} />,
+      children: [
+        {
+          path:"/home",
+          element: <Home  cart={cart} setCart={setCart}/>
+        },
+          {
+          path:"/about",
+          element: <About />
+        },
+          {
+          path:"/contact",
+          element: <Contact />
+        },
+           {
+          path:"/services",
+          element: <Services />
+        },
+           {
+          path:"/cart",
+          element: <Cart  cart={cart}/>
+        },
+        
+      ]
     }
-  ]}
-  ])
 
+  ]);
   return <RouterProvider router={router}/>;
 }
 

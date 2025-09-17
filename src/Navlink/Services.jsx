@@ -1,7 +1,6 @@
 export const Services = () => {
     return(
         <>
-        <h2>Services</h2>
-        </>
+        <h1>Services Page</h1></>
     )
 }
