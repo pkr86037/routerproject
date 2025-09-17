@@ -22,7 +22,7 @@ export const Header = ({cart}) => {
             </div>
             <div className="cart">
                 {/* <p>Cart <sup className="cart-value">{cart.length}</sup></p> */}
-                <NavLink to="/cart">Cart<sup className="cart-value">{cart.length}</sup></NavLink>
+                <NavLink className="cart-icon" to="/cart">🛒<sup className="cart-value">{cart.length}</sup></NavLink>
             </div>
         </div>
         </>

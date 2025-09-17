@@ -70,12 +70,16 @@
   background-color: #136fbf;
   padding: 1px 8px;
   border-radius: 15px;
+  color: white;
+  font-size: 20px;
+  position: relative;
+  bottom:15px;
+  right: 2px;
+  
 }
 
 .singnup{
-  background-color: blue;
-  padding: 6px 15px;
-  border-radius: 10px;
+  
 }
 
 
@@ -224,4 +228,21 @@ ul{
 
 .item1{
   display: flex;
+}
+
+.cart-icon{
+  text-decoration: none;
+  font-size: 35px;
+}
+
+
+button{
+  background-color: #e68900;
+  border: none;
+  padding: 6px 8px;
+  border-radius: 15px;
+  color: #ffffff;
+  font-family: cursive;
+  font-weight: 600;
+  font-size: 16px;
 }
