@@ -7,6 +7,7 @@ import { Contact } from './Navlink/Contact';
 import { Services } from './Navlink/Services';
 import { useState } from 'react';
 import { Cart } from './Navlink/Cart';
+import { Error } from './Navlink/Error';
 
 function App() {
   const[cart,setCart] = useState([]);
@@ -14,9 +15,10 @@ function App() {
     {
       path:"/",
       element: <AppLayoput cart={cart} />,
+      errorElement: <Error />,
       children: [
         {
-          path:"/home",
+          path:"/",
           element: <Home  cart={cart} setCart={setCart}/>
         },
           {

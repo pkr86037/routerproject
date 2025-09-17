@@ -31,7 +31,7 @@ export const Home = ({setCart}) => {
                             <h2>{item.name}</h2>
                             <p>rating - {item.rating}</p>
                             <p>Rs /- {item.price}</p>
-                            <button className="addBtn" onClick={()=> addTocart(item)}>Add to cart</button>
+                            <button className="addBtn" onClick={()=> addTocart(item)}>Add to Cart</button>
                         </li>
                     })
                 }
@@ -40,3 +40,5 @@ export const Home = ({setCart}) => {
         </>
     )
 }
+
+
